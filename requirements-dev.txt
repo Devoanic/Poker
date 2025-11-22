@@ -1,0 +1,14 @@
+# Development dependencies
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=1.0.0
+pre-commit>=2.20.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+
+# ML dependencies (optional)
+torch>=2.0.0
+torchvision>=0.15.0

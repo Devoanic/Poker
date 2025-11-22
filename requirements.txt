@@ -1,0 +1,6 @@
+numpy>=1.24
+
+# Optional ML dependencies (uncomment to enable ML features)
+# torch>=2.0.0
+# torchvision>=0.15.0
+
